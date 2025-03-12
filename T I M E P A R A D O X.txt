@@ -1,0 +1,15 @@
+T I M E P A R A D O X
+
+ideas for stuff in background of first strings part:
+- platonic solids rotating and stuff -> give lines normals so that they dont render when facing away from camera
+- landscapes, flowers, trees??
+
+idea of visuals during bridge: the process of constructing the first scene (coding compilation lol)
+- command prompt esque
+- clicking sounds are now for sliders which adjust posiiton of objects or cameras
+- clicking clock shows passing of time whilst working on it, looping chord thing shows mouse moving towards the run button lol
+
+triplet at end of bridge = cut to sped up grandfather clock pendulum?
+
+on second beat drop, quickly cut between many visuals related to common memories and distinct objects?
+visual overload ahhh
